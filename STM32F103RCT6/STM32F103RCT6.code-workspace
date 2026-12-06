@@ -2,11 +2,11 @@
   "folders": [
     {
       "name": "STM32F103RCT6 源码",
-      "path": "STM32F103RCT6"
+      "path": "."
     },
     {
       "name": "工具链 tools",
-      "path": "tools"
+      "path": "../tools"
     }
   ],
   "settings": {
