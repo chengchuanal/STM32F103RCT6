@@ -1,0 +1,24 @@
+{
+  "folders": [
+    {
+      "name": "STM32F103RCT6 源码",
+      "path": "STM32F103RCT6"
+    },
+    {
+      "name": "工具链 tools",
+      "path": "tools"
+    }
+  ],
+  "settings": {
+    "files.encoding": "utf8",
+    "files.eol": "\n",
+    "editor.formatOnSave": true,
+    "C_Cpp.default.cppStandard": "c11"
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-vscode.cpptools",
+      "marus25.cortex-debug"
+    ]
+  }
+}
