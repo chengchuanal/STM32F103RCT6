@@ -1,0 +1,14 @@
+# 下载的压缩包和解压后的工具链（体积大，不入库）
+downloads/
+tools/
+
+# 编译产物
+build/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+
+# VS Code 临时文件
+.vscode/*.log

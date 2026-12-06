@@ -1,0 +1,43 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "cwd": "${workspaceFolder}",
+    "env": {
+      "PATH": "${workspaceFolder}/../tools/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin;${workspaceFolder}/../tools/xpack-windows-build-tools-4.4.1-3/bin;${env:PATH}"
+    }
+  },
+  "tasks": [
+    {
+      "label": "Build",
+      "type": "shell",
+      "command": "make",
+      "args": ["-j4"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"],
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true }
+    },
+    {
+      "label": "Clean",
+      "type": "shell",
+      "command": "make",
+      "args": ["clean"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Flash (ST-Link)",
+      "type": "shell",
+      "command": "make",
+      "args": ["flash"],
+      "dependsOn": ["Build"],
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "shared" }
+    },
+    {
+      "label": "Erase Chip",
+      "type": "shell",
+      "command": "make",
+      "args": ["erase"],
+      "problemMatcher": []
+    }
+  ]
+}

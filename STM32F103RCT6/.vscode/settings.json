@@ -1,0 +1,16 @@
+{
+  "C_Cpp.default.configurationProvider": "ms-vscode.vscode-cmake-tools",
+  "files.associations": {
+    "*.c": "c",
+    "*.h": "c",
+    "*.s": "armasm"
+  },
+  "editor.formatOnSave": false,
+  "search.exclude": {
+    "**/build": true,
+    "**/downloads": true,
+    "**/tools": true
+  },
+  "cortex-debug.armToolchainPath": "${workspaceFolder}/../tools/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin",
+  "cortex-debug.openocdPath": "${workspaceFolder}/../tools/xpack-openocd-0.12.0-7/bin/openocd.exe"
+}
